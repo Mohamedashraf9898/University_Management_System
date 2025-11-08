@@ -1,0 +1,29 @@
+﻿@model SignUpVM
+@{
+    ViewData["Title"] = "Registeration Form";
+    Layout = "~/Views/Shared/_AuthLayout.cshtml";
+
+}
+
+<div class="main-agileinfo">
+	<div class="agileits-top">
+		<div asp-validation-summary="All" class="text-danger"></div>
+		<form asp-action="SignUp" method="post">
+			<input class="text" asp-for="FirstName" placeholder="FirstName" required=""><br />
+			<input class="text" asp-for="LastName" placeholder="LastName" required="">
+			<input class="text" asp-for="UserName" placeholder="UserName" required="">
+			<input class="text email" asp-for="Email" placeholder="Email" required="">
+			<input type="password" asp-for="Password" placeholder="Password" required="">
+			<input class="text w3lpass" asp-for="ConfirmPassword" placeholder="Confirm Password" required="">
+			
+			<input type="submit" value="SIGNUP">
+		</form>
+		<p>Do You Have Account  <a asp-action="SignIn"> Login Now!</a></p><br /><br />
+		<p class="Developed"> Developed by ||   <a href="https://github.com/Mohamedashraf9898" target="_blank">Eng:-Mohamed Ashraf</a></p>
+
+	</div>
+
+</div>
+@section Scripts {
+	<partial name="_ValidationScriptsPartial" />
+}

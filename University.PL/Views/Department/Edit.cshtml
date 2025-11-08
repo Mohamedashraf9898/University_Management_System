@@ -1,0 +1,33 @@
+﻿@model Department
+@{
+    ViewData["Title"] = "Edit";
+}
+
+<div class="container mt-5 d-flex justify-content-center">
+    <div class="card shadow-lg border-0" style="width: 450px; border-radius: 15px;">
+        <div class="card-header bg-warning text-dark text-center fw-bold" style="border-radius: 15px 15px 0 0;">
+            ✏ Edit Department
+        </div>
+
+        <div class="card-body p-4">
+            <form method="post">
+                <div class="mb-3">
+                    <label asp-for="DeptName" class="form-label fw-semibold">Department Name</label>
+                    <input asp-for="DeptName" class="form-control form-control-lg" />
+                </div>
+
+                <div class="mb-4">
+                    <label asp-for="Capacity" class="form-label fw-semibold">Capacity</label>
+                    <input asp-for="Capacity" class="form-control form-control-lg" />
+                </div>
+
+                @* <button type="submit" class="btn btn-success w-100 fw-bold">💾 Save Changes</button> *@
+                <button class="btn btn-success btn-lg" asp-action="Edit" asp-controller="Department">💾 Save Changes</button>
+            </form>
+        </div>
+
+        <div class="card-footer bg-light text-center" style="border-radius: 0 0 15px 15px;">
+            <a asp-action="index" asp-controller="Department" class="btn btn-danger btn-lg">⬅ Cancel</a>
+        </div>
+    </div>
+</div>

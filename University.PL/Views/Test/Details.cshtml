@@ -1,0 +1,83 @@
+﻿
+@* @model List<Student> *@
+    @model StudentDetailsVM
+@{
+    Layout = null;
+}
+@{
+    Student student = new Student() { Id = 10, Name = "Amr", Age = 30 };
+   
+    
+    
+    string name = "Mohamed";
+    int X = 10;
+    List<string> names = ["ali", "Mohamed", "Emad", "Ali"];
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Details</title>
+    <link rel="stylesheet" href="/lib/bootstrap/dist/css/bootstrap.css" />
+</head>
+<body>
+
+    
+
+    @if (X > 100)
+    {
+        <div>
+            X Greater Than 100
+        </div>
+    }
+    else
+    {
+        <div>
+            x Less Than 100
+        </div>
+    }
+    <ul class="m-xxl-auto  alert alert-dark align-content-center">
+        @foreach(var item in names)
+        {
+            <li>@item</li>
+        }
+    </ul>
+    <h1> @X+10</h1>@* 10+10 *@
+    <h1> @(X+10)</h1>
+    <h1 class="alert alert-info  ">@name</h1>
+    <h1>Length @name.Length</h1>
+    <table class="table table-bordered table-hover" >
+        <thead>
+            <tr class="bg-dark  text-danger">
+                <th>ID</th>
+                <th >Name</th>
+                <th>Age</th>
+            </tr>
+        </thead>
+        <tbody>
+     
+            <h1 class="alert alert-info">
+                Student in Department @Model.Department
+            </h1>
+              @foreach (var s in Model.DeptStudents)
+              {
+                  <tr>
+                      <td>@s.Id</td>
+                      <td>@s.Name</td>
+                      <td>@s.Age</td>
+                  </tr>      
+              }
+                  
+            
+        </tbody>
+    </table>
+   <div>
+       <h1>name = @ViewData["fname"]</h1>
+       <h1>x = @ViewData["x"]</h1>
+       <h1>y=@(ViewBag.y +150)</h1>
+       <h1>@(ViewBag.fname.Length)</h1>
+   </div>
+</body>
+</html>

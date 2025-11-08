@@ -1,0 +1,28 @@
+﻿
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Add</title>
+    <link rel="stylesheet" href="/lib/bootstrap/dist/css/bootstrap.css" />
+</head>
+<body>
+    <h1 class="alert alert-danger">PLZ Enter Data To Add</h1>
+    <form action="/Test/Add" @* method="post" *@>
+    <input type="submit"  value="Add"/>
+    <button type="submit">add</button>
+        x @Html.TextBox("x")
+        <br />
+        <br />
+        y @Html.TextBox("y")
+    </form>
+   
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script></script>
+</body>
+</html>

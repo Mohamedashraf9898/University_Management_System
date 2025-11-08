@@ -1,0 +1,21 @@
+﻿@model IEnumerable<IdentityRole>
+@{
+    ViewData["Title"] = "Show Roles";
+}
+
+<div class="container mt-5 d-flex flex-wrap justify-content-center gap-4">
+    @foreach (var role in Model)
+    {
+        <div class="card shadow-lg border-0" style="width: 350px; border-radius: 15px;">
+            <div class="card-header bg-primary text-white text-center fw-bold" style="border-radius: 15px 15px 0 0;">
+                Role Details
+            </div>
+            <div class="card-body p-4 text-center">
+                <p class="mb-0"><span class="fw-bold">Role Name:</span> @role.Name</p>
+            </div>
+            <div class="card-footer bg-light text-center" style="border-radius: 0 0 15px 15px;">
+                <small class="text-muted">Role ID: @role.Id</small>
+            </div>
+        </div>
+    }
+</div>

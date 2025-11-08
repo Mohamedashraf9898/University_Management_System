@@ -1,0 +1,58 @@
+﻿@model DepartmentCoursesVM
+@{
+    ViewData["Title"] = "Edit Courses";
+}
+
+<div class="text-center my-4">
+    <h1 class="fw-bold" style="font-size: 32px; letter-spacing: 1px;">
+         Edit Courses for <span class="text-primary">@Model.Department.DeptName</span>
+    </h1>
+</div>
+
+<div class="d-flex justify-content-center">
+    <div class="col-md-8">
+        <div class="card shadow-lg border-0" style="border-radius: 15px;">
+            <div class="card-header bg-warning text-dark text-center fw-bold" style="border-radius: 15px 15px 0 0;">
+                 Edit Courses for Department — @Model.Department.DeptName
+            </div>
+
+            <div class="card-body p-4">
+                <form method="post">
+                    <input type="hidden" name="id" value="@Model.Department.Id" />
+
+                    <!-- Courses to Remove -->
+                    <div class="mb-4 p-3" style="border: 1px solid #f5c2c7; background-color: #f8d7da; border-radius: 10px;">
+                        <label class="form-label fw-bold" style="color: #842029;">
+                            ❌ Select Courses to Remove
+                        </label>
+                        <select multiple name="coursestoremove" class="form-select form-select-lg border-danger" size="5">
+                            @foreach (var item in Model.CoursesExistsInDepartment)
+                            {
+                                <option value="@item.Id">@item.Name</option>
+                            }
+                        </select>
+                    </div>
+
+                    <!-- Courses to Add -->
+                    <div class="mb-4 p-3" style="border: 1px solid #b6d4fe; background-color: #cfe2ff; border-radius: 10px;">
+                        <label class="form-label fw-bold" style="color: #084298;">
+                            ✅ Select Courses to Add
+                        </label>
+                        <select multiple name="coursestoadd" class="form-select form-select-lg border-primary" size="5">
+                            @foreach (var item in Model.CoursesDoesnotExistsInDepartment)
+                            {
+                                <option value="@item.Id">@item.Name</option>
+                            }
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn btn-success w-100 fw-bold btn-lg">💾 Update Changes</button>
+                </form>
+            </div>
+
+            <div class="card-footer bg-light text-center" style="border-radius: 0 0 15px 15px;">
+                <a asp-action="index" asp-controller="Department" class="btn btn-danger btn-lg">⬅ Cancel</a>
+            </div>
+        </div>
+    </div>
+</div>

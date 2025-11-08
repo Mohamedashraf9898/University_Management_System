@@ -1,0 +1,150 @@
+﻿body {
+	min-height: 70vh;
+	margin: 0;
+	font-family: 'Roboto', sans-serif;
+	color: #f5f5f5;
+	background: url('/images/auth-bg.jpg') no-repeat center center fixed;
+	background-size: cover;
+	position: relative;
+	overflow: auto;
+}
+
+	body::before {
+		content: "";
+		position: fixed;
+		top: 0;
+		left: 0;
+		width: 100%;
+		height: 100%;
+		background: rgba(0,0,0,0.55);
+		درجة التعتيم z-index: -1;
+	}
+
+/* === Title === */
+h1 {
+	font-size: 3em;
+	text-align: center;
+	color: white;
+	font-weight: 300;
+	text-transform: capitalize;
+	letter-spacing: 3px;
+	margin-bottom: 25px;
+}
+
+/* === Main Container === */
+.main-w3layouts {
+	padding: 3em 0 1em;
+}
+
+.main-agileinfo {
+	width: 35%;
+	margin: 3em auto;
+	background: rgba(255, 255, 255, 0.20);
+	backdrop-filter: blur(8px); 
+	box-shadow: 0 4px 25px rgba(0, 0, 0, 0.6);
+	border-radius: 12px;
+}
+
+.agileits-top {
+	padding: 3em;
+}
+
+/* === Input Fields === */
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+	font-size: 1em;
+	color: #000; 
+	width: 100%;
+	display: block;
+	border: none;
+	padding: 0.9em;
+	border-radius: 6px;
+	margin-bottom: 20px;
+	background: #e6e6e6; 
+	box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1);
+	transition: all 0.3s ease;
+}
+
+	input[type="text"]:focus,
+	input[type="email"]:focus,
+	input[type="password"]:focus {
+		background: #f0f0f0;
+		outline: none;
+		border: 1px solid #4caf50;
+	}
+
+/* === Placeholder === */
+input::placeholder {
+	color: black;
+	opacity: 0.8;
+}
+
+/* === Submit Button === */
+input[type="submit"] {
+	font-size: 1em;
+	color: #fff;
+	background: #2e7d32;
+	outline: none;
+	border: 1px solid #2e7d32;
+	cursor: pointer;
+	padding: 1em;
+	width: 100%;
+	margin-top: 15px;
+	letter-spacing: 2px;
+	border-radius: 6px;
+	transition: 0.3s;
+}
+
+	input[type="submit"]:hover {
+		background: #43a047;
+	}
+
+/* === Text Links === */
+.agileits-top p {
+	font-size: 1em;
+	color: #ccc;
+	text-align: center;
+	margin-top: 10px;
+}
+
+	.agileits-top p a {
+		color: #76b852;
+		font-weight: 500;
+		transition: 0.3s;
+	}
+
+		.agileits-top p a:hover {
+			color: #a5d6a7;
+		}
+
+/* === Checkbox === */
+.wthree-text label {
+	font-size: 0.9em;
+	color: #ddd;
+	font-weight: 300;
+	cursor: pointer;
+}
+
+input.checkbox {
+	accent-color: #4caf50;
+}
+
+/* === Decoration === */
+.colorlib-bubbles li {
+	background-color: rgba(255, 255, 255, 0.05);
+}
+
+/* === Footer === */
+.colorlibcopy-agile p {
+	color: #bbb;
+}
+
+	.colorlibcopy-agile p a {
+		color: #8bc34a;
+	}
+
+		.colorlibcopy-agile p a:hover {
+			color: #c5e1a5;
+		}
+		

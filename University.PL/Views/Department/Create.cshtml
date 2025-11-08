@@ -1,0 +1,39 @@
+﻿@model Department
+@{
+    ViewData["Title"] = "Add Department";
+}
+
+<style>
+
+    .input-group-wrapper {
+        transition: transform 0.3s ease-in-out;
+    }
+
+        .input-group-wrapper:has(input:focus) {
+            transform: scale(1.5);
+            z-index: 10;
+            position: relative;
+        }
+
+</style>
+
+<div class="d-flex justify-content-center align-items-center" style="min-height: 80vh;">
+    <form asp-action="create" asp-controller="department" class="p-4 shadow rounded" style="width: 400px; background-color: #f9f9f9;">
+        <h3 class="text-center mb-3 text-primary">Add Department</h3>
+
+        <div class="mb-3 input-group-wrapper">
+            <label asp-for="DeptName" class="form-label fw-bold">Name</label>
+            <input asp-for="DeptName" class="form-control form-control-lg" />
+        </div>
+        <br />
+        
+
+        <div class="mb-3 input-group-wrapper">
+            <label asp-for="Capacity" class="form-label fw-bold">Capacity</label>
+            <input asp-for="Capacity" id="Capacity" class="form-control form-control-lg" />
+        </div>
+
+        <button type="submit" class="btn btn-success btn-lg w-100">Add</button><br /><br />
+        <button type="submit" class="btn btn-danger btn-lg w-100" asp-action="index" asp-controller="department">Back To List</button><br /><br />
+    </form>
+</div>

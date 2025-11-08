@@ -1,0 +1,30 @@
+﻿@model Department
+@{
+    ViewData["Title"] = "ViewCourses";
+}
+<div class="text-center my-4">
+    <h1 class="fw-bold" style="font-size: 32px; letter-spacing: 1px;">
+         View Courses of <span class="text-primary">@Model.DeptName</span>
+    </h1>
+</div>
+
+<div class="d-flex justify-content-center">
+    <div class="col-md-4">
+        <div class="card shadow-sm border-0" style="border-radius: 15px;">
+            <div class="card-header bg-success text-white fw-bold text-center" style="border-radius: 15px 15px 0 0;">
+                ✅ Currently Courses In Department :- @Model.DeptName
+            </div>
+            <div class="card-body" style="background-color: #d1e7dd; border-radius: 0 0 15px 15px;">
+                <ul class="list-group">
+                    @foreach (var item in Model.Courses)
+                    {
+                        <li class="list-group-item list-group-item-success fw-semibold">
+                            ✔ <a asp-controller="department" asp-action="updatestudentdegree" asp-route-deptid="@Model.Id" asp-route-crsid="@item.Id">@item.Name</a>
+                        </li>
+                    }
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+

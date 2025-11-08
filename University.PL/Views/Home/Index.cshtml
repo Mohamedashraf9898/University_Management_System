@@ -1,0 +1,88 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<style>
+    body {
+        background: url('/images/university-bg.jpg') no-repeat center center fixed;
+        background-size: cover; 
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+    }
+    .welcome-banner {
+        background: transparent; 
+        padding: 80px 20px;
+        color: white;
+        text-shadow: 2px 2px 4px rgba(0,0,0,0.6);
+        margin: 30px auto;
+        text-align: center;
+    }
+
+    .welcome-title {
+        font-family: 'Poppins', sans-serif;
+        font-size: 55px;
+        font-weight: 700;
+        text-align: center;
+        color: white;
+        text-shadow: 3px 3px 6px rgba(0,0,0,0.6);
+        letter-spacing: 2px;
+    }
+    .Auth-buttons {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 40px;
+        margin-top: 30px;
+    }
+        .Auth-buttons .btn {
+            font-size: 22px;
+            font-weight: bold; 
+            padding: 12px 40px;
+            border-radius: 10px;
+            transition: all 0.3s ease;
+        }
+    .btn-signup {
+        background-color: #4ca1af;
+        color: white;
+        border: none;
+        border-radius: 40px; 
+        padding: 8px 20px;
+        font-weight: 600;
+        transition: all 0.3s ease; 
+    }
+
+        .btn-signup:hover {
+            background-color: #28a745;
+            transform: scale(1.05);
+        }
+
+    .btn-signin {
+        background-color: #4ca1af;
+        color: white;
+        border: none;
+        border-radius: 25px;
+        padding: 8px 20px;
+        font-weight: 600;
+        transition: all 0.3s ease;
+    }
+
+        .btn-signin:hover {
+            background-color: #28a745;
+            transform: scale(1.05);
+        }
+</style>
+
+<div class="welcome-banner text-center">
+    <h1 class="welcome-title">🎓 Welcome To Our University 🎓</h1>
+    <p style="font-size: 18px;">Manage Students & Departments Easily</p>
+</div>
+<br />
+@* <div class="Auth-buttons">
+    <a asp-controller="Account" asp-action="SignUp" class="btn btn-signup">Sign Up</a>
+    <a asp-controller="Account" asp-action="SignIn" class="btn btn-signin">Sign In</a>
+   
+</div> *@
+@* <div class="text-center">
+    <h4>Use the Navigation Bar above to get started</h4>
+</div> *@

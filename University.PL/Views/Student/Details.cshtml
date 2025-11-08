@@ -1,0 +1,24 @@
+﻿
+@model Student
+@{
+    ViewData["Title"] = " Student Details";
+}
+
+
+<div class="container mt-5 d-flex justify-content-center">
+    <div class="card shadow-lg border-0" style="width: 700px; border-radius: 15px;">
+        <div class="card-header bg-primary text-white text-center fw-bold" style="border-radius: 15px 15px 0 0;">
+            Student Details
+        </div>
+        <div class="card-body p-4">
+            <p class="mb-3"><span class="fw-bold text-black"> ID:</span> <span class="text-dark">@Model.Id</span></p>
+            <p class="mb-3"><span class="fw-bold text-black"> Name:</span> <span class="text-dark">@Model.Name</span></p>
+            <p class="mb-3"><span class="fw-bold text-black"> Age:</span> <span class="text-dark">@Model.Age</span></p>
+            <p class="mb-3"><span class="fw-bold text-black"> Department:</span> <span class="text-dark">@Model.Department.DeptName</span></p>
+        </div>
+        <div class="card-footer bg-light text-center" style="border-radius: 0 0 15px 15px;">
+            <a asp-action="index" asp-controller="student"  class="btn btn-danger btn-lg"> Back to List</a>
+        </div>
+    </div>
+</div>
+
